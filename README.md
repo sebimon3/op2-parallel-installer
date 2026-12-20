@@ -1,4 +1,7 @@
 # OP-2.2 Parallel Installer
+> [!NOTE]
+> Windows Defender may flag this installer as a Trojan. This is a machine learning heuristic detection and is not indicative of actual malicious code. If you are still unsure, simply do not use the installer.
+
 > [!CAUTION]
 > This was entirely vibecoded. The goal was simply to speed up the installation process, addon selection and installation should work properly, however i have not tested every possible selection case. The generated code may be laughably bad in some cases, i will most likely not merge any changes to improve code quality. If theres a genuine issue, please file one or submit a PR.
 
